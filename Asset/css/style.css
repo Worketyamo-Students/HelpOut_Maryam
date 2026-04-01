@@ -1,0 +1,25 @@
+:root{
+    --btn-color: #952A2A;
+    --text-btn:#FFFFFF;
+    --nav-text:#404040CC;
+}
+
+a{
+    text-decoration: none;
+}
+
+.header{
+    display: flex;
+    justify-content:space-around !important;
+    gap: 6rem;
+    align-items: center !important;
+    font-size: 2rem;
+    font-family: 'Montaga',sans-serif;
+    padding: 0 8rem;
+    text-align: center!important;
+}
+.header u{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
